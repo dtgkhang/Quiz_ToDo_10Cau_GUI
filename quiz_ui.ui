@@ -1,0 +1,235 @@
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>900</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Trắc nghiệm PyQt</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayout_root" stretch="0,1,0">
+    <item>
+     <widget class="QLabel" name="title_label">
+      <property name="text">
+       <string>🧠 Trắc nghiệm PyQt - 10 câu</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QScrollArea" name="scrollArea">
+      <property name="widgetResizable">
+       <bool>true</bool>
+      </property>
+      <widget class="QWidget" name="scrollAreaWidgetContents">
+       <property name="geometry">
+        <rect>
+         <x>0</x>
+         <y>0</y>
+         <width>780</width>
+         <height>760</height>
+        </rect>
+       </property>
+       <layout class="QVBoxLayout" name="questionsLayout">
+        <!-- Question 1 -->
+        <item>
+         <widget class="QGroupBox" name="q1_group">
+          <property name="title">
+           <string>Câu 1</string>
+          </property>
+          <layout class="QVBoxLayout" name="q1_layout">
+           <item>
+            <widget class="QLabel" name="q1_label">
+             <property name="text">
+              <string>Question 1</string>
+             </property>
+             <property name="wordWrap">
+              <bool>true</bool>
+             </property>
+            </widget>
+           </item>
+           <item><widget class="QRadioButton" name="q1_opt1"><property name="text"><string>A</string></property></widget></item>
+           <item><widget class="QRadioButton" name="q1_opt2"><property name="text"><string>B</string></property></widget></item>
+           <item><widget class="QRadioButton" name="q1_opt3"><property name="text"><string>C</string></property></widget></item>
+           <item><widget class="QRadioButton" name="q1_opt4"><property name="text"><string>D</string></property></widget></item>
+          </layout>
+         </widget>
+        </item>
+        <!-- Question 2 -->
+        <item>
+         <widget class="QGroupBox" name="q2_group">
+          <property name="title">
+           <string>Câu 2</string>
+          </property>
+          <layout class="QVBoxLayout" name="q2_layout">
+           <item><widget class="QLabel" name="q2_label"><property name="text"><string>Question 2</string></property><property name="wordWrap"><bool>true</bool></property></widget></item>
+           <item><widget class="QRadioButton" name="q2_opt1"><property name="text"><string>A</string></property></widget></item>
+           <item><widget class="QRadioButton" name="q2_opt2"><property name="text"><string>B</string></property></widget></item>
+           <item><widget class="QRadioButton" name="q2_opt3"><property name="text"><string>C</string></property></widget></item>
+           <item><widget class="QRadioButton" name="q2_opt4"><property name="text"><string>D</string></property></widget></item>
+          </layout>
+         </widget>
+        </item>
+        <!-- Question 3 -->
+        <item>
+         <widget class="QGroupBox" name="q3_group">
+          <property name="title">
+           <string>Câu 3</string>
+          </property>
+          <layout class="QVBoxLayout" name="q3_layout">
+           <item><widget class="QLabel" name="q3_label"><property name="text"><string>Question 3</string></property><property name="wordWrap"><bool>true</bool></property></widget></item>
+           <item><widget class="QRadioButton" name="q3_opt1"><property name="text"><string>A</string></property></widget></item>
+           <item><widget class="QRadioButton" name="q3_opt2"><property name="text"><string>B</string></property></widget></item>
+           <item><widget class="QRadioButton" name="q3_opt3"><property name="text"><string>C</string></property></widget></item>
+           <item><widget class="QRadioButton" name="q3_opt4"><property name="text"><string>D</string></property></widget></item>
+          </layout>
+         </widget>
+        </item>
+        <!-- Question 4 -->
+        <item>
+         <widget class="QGroupBox" name="q4_group">
+          <property name="title">
+           <string>Câu 4</string>
+          </property>
+          <layout class="QVBoxLayout" name="q4_layout">
+           <item><widget class="QLabel" name="q4_label"><property name="text"><string>Question 4</string></property><property name="wordWrap"><bool>true</bool></property></widget></item>
+           <item><widget class="QRadioButton" name="q4_opt1"><property name="text"><string>A</string></property></widget></item>
+           <item><widget class="QRadioButton" name="q4_opt2"><property name="text"><string>B</string></property></widget></item>
+           <item><widget class="QRadioButton" name="q4_opt3"><property name="text"><string>C</string></property></widget></item>
+           <item><widget class="QRadioButton" name="q4_opt4"><property name="text"><string>D</string></property></widget></item>
+          </layout>
+         </widget>
+        </item>
+        <!-- Question 5 -->
+        <item>
+         <widget class="QGroupBox" name="q5_group">
+          <property name="title">
+           <string>Câu 5</string>
+          </property>
+          <layout class="QVBoxLayout" name="q5_layout">
+           <item><widget class="QLabel" name="q5_label"><property name="text"><string>Question 5</string></property><property name="wordWrap"><bool>true</bool></property></widget></item>
+           <item><widget class="QRadioButton" name="q5_opt1"><property name="text"><string>A</string></property></widget></item>
+           <item><widget class="QRadioButton" name="q5_opt2"><property name="text"><string>B</string></property></widget></item>
+           <item><widget class="QRadioButton" name="q5_opt3"><property name="text"><string>C</string></property></widget></item>
+           <item><widget class="QRadioButton" name="q5_opt4"><property name="text"><string>D</string></property></widget></item>
+          </layout>
+         </widget>
+        </item>
+        <!-- Question 6 -->
+        <item>
+         <widget class="QGroupBox" name="q6_group">
+          <property name="title">
+           <string>Câu 6</string>
+          </property>
+          <layout class="QVBoxLayout" name="q6_layout">
+           <item><widget class="QLabel" name="q6_label"><property name="text"><string>Question 6</string></property><property name="wordWrap"><bool>true</bool></property></widget></item>
+           <item><widget class="QRadioButton" name="q6_opt1"><property name="text"><string>A</string></property></widget></item>
+           <item><widget class="QRadioButton" name="q6_opt2"><property name="text"><string>B</string></property></widget></item>
+           <item><widget class="QRadioButton" name="q6_opt3"><property name="text"><string>C</string></property></widget></item>
+           <item><widget class="QRadioButton" name="q6_opt4"><property name="text"><string>D</string></property></widget></item>
+          </layout>
+         </widget>
+        </item>
+        <!-- Question 7 -->
+        <item>
+         <widget class="QGroupBox" name="q7_group">
+          <property name="title">
+           <string>Câu 7</string>
+          </property>
+          <layout class="QVBoxLayout" name="q7_layout">
+           <item><widget class="QLabel" name="q7_label"><property name="text"><string>Question 7</string></property><property name="wordWrap"><bool>true</bool></property></widget></item>
+           <item><widget class="QRadioButton" name="q7_opt1"><property name="text"><string>A</string></property></widget></item>
+           <item><widget class="QRadioButton" name="q7_opt2"><property name="text"><string>B</string></property></widget></item>
+           <item><widget class="QRadioButton" name="q7_opt3"><property name="text"><string>C</string></property></widget></item>
+           <item><widget class="QRadioButton" name="q7_opt4"><property name="text"><string>D</string></property></widget></item>
+          </layout>
+         </widget>
+        </item>
+        <!-- Question 8 -->
+        <item>
+         <widget class="QGroupBox" name="q8_group">
+          <property name="title">
+           <string>Câu 8</string>
+          </property>
+          <layout class="QVBoxLayout" name="q8_layout">
+           <item><widget class="QLabel" name="q8_label"><property name="text"><string>Question 8</string></property><property name="wordWrap"><bool>true</bool></property></widget></item>
+           <item><widget class="QRadioButton" name="q8_opt1"><property name="text"><string>A</string></property></widget></item>
+           <item><widget class="QRadioButton" name="q8_opt2"><property name="text"><string>B</string></property></widget></item>
+           <item><widget class="QRadioButton" name="q8_opt3"><property name="text"><string>C</string></property></widget></item>
+           <item><widget class="QRadioButton" name="q8_opt4"><property name="text"><string>D</string></property></widget></item>
+          </layout>
+         </widget>
+        </item>
+        <!-- Question 9 -->
+        <item>
+         <widget class="QGroupBox" name="q9_group">
+          <property name="title">
+           <string>Câu 9</string>
+          </property>
+          <layout class="QVBoxLayout" name="q9_layout">
+           <item><widget class="QLabel" name="q9_label"><property name="text"><string>Question 9</string></property><property name="wordWrap"><bool>true</bool></property></widget></item>
+           <item><widget class="QRadioButton" name="q9_opt1"><property name="text"><string>A</string></property></widget></item>
+           <item><widget class="QRadioButton" name="q9_opt2"><property name="text"><string>B</string></property></widget></item>
+           <item><widget class="QRadioButton" name="q9_opt3"><property name="text"><string>C</string></property></widget></item>
+           <item><widget class="QRadioButton" name="q9_opt4"><property name="text"><string>D</string></property></widget></item>
+          </layout>
+         </widget>
+        </item>
+        <!-- Question 10 -->
+        <item>
+         <widget class="QGroupBox" name="q10_group">
+          <property name="title">
+           <string>Câu 10</string>
+          </property>
+          <layout class="QVBoxLayout" name="q10_layout">
+           <item><widget class="QLabel" name="q10_label"><property name="text"><string>Question 10</string></property><property name="wordWrap"><bool>true</bool></property></widget></item>
+           <item><widget class="QRadioButton" name="q10_opt1"><property name="text"><string>A</string></property></widget></item>
+           <item><widget class="QRadioButton" name="q10_opt2"><property name="text"><string>B</string></property></widget></item>
+           <item><widget class="QRadioButton" name="q10_opt3"><property name="text"><string>C</string></property></widget></item>
+           <item><widget class="QRadioButton" name="q10_opt4"><property name="text"><string>D</string></property></widget></item>
+          </layout>
+         </widget>
+        </item>
+        <item>
+         <spacer name="verticalSpacer">
+          <property name="orientation">
+           <enum>Qt::Vertical</enum>
+          </property>
+          <property name="sizeHint" stdset="0">
+           <size>
+            <width>20</width>
+            <height>40</height>
+           </size>
+          </property>
+         </spacer>
+        </item>
+       </layout>
+      </widget>
+     </widget>
+    </item>
+    <item>
+     <widget class="QPushButton" name="submit_btn">
+      <property name="text">
+       <string>Nộp bài</string>
+      </property>
+      <property name="minimumHeight">
+       <number>40</number>
+      </property>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar"/>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
